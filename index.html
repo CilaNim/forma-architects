@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <title>FORMA ARCHITECTS | Spaces That Speak</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="description" content="FORMA ARCHITECTS is an architecture studio in Lahore, Islamabad and Dubai. Concrete, stone, water and light: architecture shaped by light, form and purpose.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0f1012">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FORMA">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <meta name="referrer" content="no-referrer">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FORMA ARCHITECTS">
+  <meta property="og:title" content="FORMA ARCHITECTS | Spaces That Speak">
+  <meta property="og:description" content="Architecture shaped by light, form &amp; purpose. Studios in Lahore, Islamabad and Dubai.">
+  <meta property="og:image" content="./assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+  <link rel="dns-prefetch" href="https://upload.wikimedia.org">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500&amp;family=Inter:wght@300;400;500&amp;display=optional">
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/motion.css">
+  <link rel="preload" as="image" href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kimbell_Art_Museum_Dusk_Highsmith.jpg/1280px-Kimbell_Art_Museum_Dusk_Highsmith.jpg" fetchpriority="high" referrerpolicy="no-referrer">
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="customCursor" class="custom-cursor" aria-hidden="true"><span class="custom-cursor-dot"></span></div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="#home" aria-label="FORMA ARCHITECTS, home">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="3" y="3" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="9" y="9" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="brand-word">FORMA</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="#home">HOME</a>
+        <a class="nav-link" href="#projects">PROJECTS</a>
+        <a class="nav-link" href="#studio">STUDIO</a>
+        <a class="nav-link" href="#journal">JOURNAL</a>
+        <button class="nav-link nav-link-btn" type="button" data-open-drawer="about" aria-haspopup="dialog">ABOUT</button>
+        <a class="nav-link" href="#contact">CONTACT</a>
+      </nav>
+      <button id="menuToggleBtn" class="menu-toggle tap-target" type="button" aria-expanded="false" aria-controls="fullscreenMenu" aria-label="Open menu">
+        <span class="menu-toggle-label">MENU</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- FULLSCREEN MENU -->
+  <div id="fullscreenMenu" class="fullscreen-menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+    <div class="fullscreen-menu-inner">
+      <nav aria-label="Site menu">
+        <ol class="menu-list">
+          <li><a class="menu-link tap-target" href="#home"><span class="menu-num">01</span><span class="menu-text">HOME</span></a></li>
+          <li><a class="menu-link tap-target" href="#projects"><span class="menu-num">02</span><span class="menu-text">SELECTED WORK</span></a></li>
+          <li><a class="menu-link tap-target" href="#studio"><span class="menu-num">03</span><span class="menu-text">STUDIO &amp; PROCESS</span></a></li>
+          <li><a class="menu-link tap-target" href="#journal"><span class="menu-num">04</span><span class="menu-text">JOURNAL</span></a></li>
+          <li><button class="menu-link menu-link-btn tap-target" type="button" data-open-drawer="about" aria-haspopup="dialog"><span class="menu-num">05</span><span class="menu-text">ABOUT</span></button></li>
+          <li><button class="menu-link menu-link-btn tap-target" type="button" data-open-brief aria-haspopup="dialog"><span class="menu-num">06</span><span class="menu-text">START A PROJECT</span></button></li>
+        </ol>
+      </nav>
+      <p class="menu-foot">info@forma.studio<span class="menu-foot-sep"> / </span>Lahore &middot; Islamabad &middot; Dubai</p>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div id="heroParallax" class="hero-parallax">
+        <div id="heroSlidesLayer" class="hero-slides" aria-live="off"></div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="hero-grid container">
+        <div id="heroContent" class="hero-content">
+          <p id="heroEyebrow" class="eyebrow hero-eyebrow">ARCHITECTURE STUDIO</p>
+          <h1 class="hero-title">
+            <span id="heroTitle1" class="hero-title-line">SPACES</span>
+            <span id="heroTitle2" class="hero-title-line hero-title-outline">THAT SPEAK.</span>
+          </h1>
+          <p id="heroSubtitle" class="hero-subtitle">Architecture shaped by light, form &amp; purpose.</p>
+          <div class="hero-actions">
+            <a class="btn btn-outline magnetic tap-target" href="#projects"><span class="btn-label">VIEW SELECTED WORK</span></a>
+            <button class="btn btn-ghost magnetic tap-target" type="button" data-open-brief aria-haspopup="dialog"><span class="btn-label">START A PROJECT</span></button>
+          </div>
+        </div>
+        <div class="hero-controls" role="group" aria-label="Hero slideshow controls">
+          <button id="slideCounterBtn" class="slide-counter tap-target" type="button" aria-label="Next slide">
+            <span id="slideCurrentNum" class="slide-current">01</span><span class="slide-sep" aria-hidden="true"></span><span id="slideTotalNum" class="slide-total">06</span>
+          </button>
+          <div id="heroDots" class="hero-dots" role="group" aria-label="Choose slide"></div>
+          <div class="hero-arrows">
+            <button id="heroPrevBtn" class="arrow-btn tap-target" type="button" aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+            </button>
+            <button id="heroNextBtn" class="arrow-btn tap-target" type="button" aria-label="Next slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="hero-scroll" aria-hidden="true"><span class="hero-scroll-line"></span>SCROLL</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-projects" aria-labelledby="projectsHeading">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 / SELECTED WORK</p>
+          <h2 id="projectsHeading" class="section-title">SELECTED WORK</h2>
+          <p class="section-lede">Ten built and in-progress works across residential, cultural, commercial and pavilion typologies.</p>
+        </header>
+
+        <div class="catalog-toolbar reveal" role="region" aria-label="Project catalog filters">
+          <div id="catalogCategoryFilters" class="filter-row" role="group" aria-label="Filter by category">
+            <button class="filter-btn tap-target is-active" type="button" data-filter="ALL" aria-pressed="true">ALL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="RESIDENTIAL" aria-pressed="false">RESIDENTIAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="CULTURAL" aria-pressed="false">CULTURAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="COMMERCIAL" aria-pressed="false">COMMERCIAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="PAVILION" aria-pressed="false">PAVILION</button>
+          </div>
+          <div class="catalog-controls">
+            <label class="select-wrap">
+              <span class="select-label">YEAR</span>
+              <select id="catalogYearFilter" class="select tap-target" aria-label="Filter by year"><option value="ALL">ALL YEARS</option></select>
+            </label>
+            <label class="select-wrap">
+              <span class="select-label">LOCATION</span>
+              <select id="catalogLocationFilter" class="select tap-target" aria-label="Filter by location"><option value="ALL">ALL LOCATIONS</option></select>
+            </label>
+            <button id="catalogResetBtn" class="text-btn tap-target" type="button">RESET</button>
+            <p id="catalogCount" class="catalog-count" role="status" aria-live="polite">10 PROJECTS</p>
+            <div class="view-toggle" role="group" aria-label="Layout">
+              <button id="viewGridBtn" class="view-btn tap-target is-active" type="button" aria-pressed="true" aria-label="Grid view">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                <span class="view-btn-label">GRID</span>
+              </button>
+              <button id="viewListBtn" class="view-btn tap-target" type="button" aria-pressed="false" aria-label="List view">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                <span class="view-btn-label">LIST</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="selectedWorkGrid" class="project-grid is-grid" aria-live="off"></div>
+        <div id="listHoverPreview" class="list-hover-preview" aria-hidden="true"></div>
+
+        <div class="section-foot reveal">
+          <button id="openArchiveBtn" class="btn btn-outline magnetic tap-target" type="button" aria-haspopup="dialog"><span class="btn-label">OPEN FULL ARCHIVE</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO & PROCESS -->
+    <section id="studio" class="section section-studio" aria-labelledby="studioHeading">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 / STUDIO &amp; PROCESS</p>
+          <h2 id="studioHeading" class="section-title">STUDIO &amp; PROCESS</h2>
+          <p class="section-lede">Founded in 2016, FORMA works from Lahore, Islamabad and Dubai. We begin with light and end with a material you can touch.</p>
+        </header>
+
+        <dl class="stats reveal" aria-label="Studio figures">
+          <div class="stat"><dt>BUILT WORKS</dt><dd>42+</dd></div>
+          <div class="stat"><dt>AWARDS</dt><dd>14</dd></div>
+          <div class="stat"><dt>STUDIOS</dt><dd>03</dd></div>
+        </dl>
+
+        <div id="studioProcessGrid" class="process-grid" aria-label="Design process"></div>
+
+        <div class="materials">
+          <h3 class="subhead reveal">MATERIAL PALETTE</h3>
+          <div class="materials-layout">
+            <div id="materialSwatches" class="material-swatches" role="group" aria-label="Materials"></div>
+            <div id="materialDetailPanel" class="material-detail" role="region" aria-live="polite" aria-label="Material detail"></div>
+          </div>
+        </div>
+
+        <div class="studio-gallery-wrap">
+          <h3 class="subhead reveal">INSIDE THE STUDIO</h3>
+          <div id="studioGalleryGrid" class="studio-gallery"></div>
+        </div>
+
+        <div class="section-foot reveal">
+          <button id="openStudioDrawerBtn" class="btn btn-outline magnetic tap-target" type="button" aria-haspopup="dialog"><span class="btn-label">ABOUT THE STUDIO</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section id="journal" class="section section-journal" aria-labelledby="journalHeading">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 / JOURNAL</p>
+          <h2 id="journalHeading" class="section-title">JOURNAL</h2>
+          <p class="section-lede">Notes on light, acoustics, climate and the city.</p>
+        </header>
+        <div id="journalGrid" class="journal-grid"></div>
+        <div class="section-foot reveal">
+          <button id="openJournalArchiveBtn" class="btn btn-outline magnetic tap-target" type="button"><span class="btn-label">ALL ISSUES</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="cta" aria-labelledby="ctaHeading">
+      <div class="cta-bg" aria-hidden="true">
+        <img id="ctaBgImg" class="img-fade cta-bg-img" alt="" width="1600" height="900" decoding="async" referrerpolicy="no-referrer" loading="lazy">
+        <div class="cta-scrim"></div>
+      </div>
+      <div class="container cta-inner">
+        <p class="eyebrow reveal">06 / START A PROJECT</p>
+        <h2 id="ctaHeading" class="cta-title reveal">LET'S BUILD<br><span class="hero-title-outline">SOMETHING QUIET.</span></h2>
+        <p class="cta-lede reveal">Tell us about the site, the programme and the timeline. We reply within two working days.</p>
+        <div class="cta-actions reveal">
+          <button id="openBriefBtn" class="btn btn-solid magnetic tap-target" type="button" aria-haspopup="dialog"><span class="btn-label">START A PROJECT</span></button>
+          <button id="copyEmailBtn" class="btn btn-outline magnetic tap-target" type="button" data-email="info@forma.studio"><span class="btn-label">COPY EMAIL</span></button>
+        </div>
+        <p class="cta-mail"><a href="mailto:info@forma.studio">info@forma.studio</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid-bg" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-word">FORMA</span>
+        <p class="footer-tag">Spaces That Speak.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-head">STUDIOS</h3>
+        <ul class="footer-list"><li>Lahore</li><li>Islamabad</li><li>Dubai</li></ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-head">CONTACT</h3>
+        <ul class="footer-list"><li><a href="mailto:info@forma.studio">info@forma.studio</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-head">FOLLOW</h3>
+        <ul class="footer-list footer-social">
+          <li><button class="social-toast-btn tap-target" type="button" data-social="Instagram">INSTAGRAM</button></li>
+          <li><button class="social-toast-btn tap-target" type="button" data-social="LinkedIn">LINKEDIN</button></li>
+          <li><button class="social-toast-btn tap-target" type="button" data-social="Pinterest">PINTEREST</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; 2024 FORMA ARCHITECTS</p>
+      <p>LAHORE / ISLAMABAD / DUBAI</p>
+    </div>
+  </footer>
+
+  <!-- TOASTS -->
+  <div id="toastBox" class="toast-box" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- PROJECT MODAL -->
+  <div id="projectModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-panel modal-sheet-panel project-panel" role="dialog" aria-modal="true" aria-labelledby="pmTitle" tabindex="-1">
+      <div class="sheet-swipe-zone" data-swipe-close="projectModal"><span class="sheet-drag-handle" aria-hidden="true"></span></div>
+      <button class="modal-close-btn tap-target" type="button" data-close="projectModal" aria-label="Close project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <div class="modal-scroll project-scroll">
+        <div class="pm-layout">
+          <div class="pm-visual">
+            <div class="pm-mode" role="group" aria-label="View mode">
+              <button id="pmModePhotoBtn" class="mode-btn tap-target is-active" type="button" aria-pressed="true">PHOTOGRAPHY</button>
+              <button id="pmModePlanBtn" class="mode-btn tap-target" type="button" aria-pressed="false">PLAN</button>
+            </div>
+            <div class="pm-stage">
+              <div id="pmStagePhoto" class="pm-stage-photo">
+                <img id="pmHeroImg" class="img-fade pm-hero-img" alt="" width="1600" height="1000" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <span id="pmAngleCounter" class="pm-angle-counter">01 / 04</span>
+              </div>
+              <div id="pmStagePlan" class="pm-stage-plan" hidden></div>
+              <button id="pmOpenLightboxBtn" class="pm-expand-btn tap-target" type="button" aria-haspopup="dialog" aria-label="Open fullscreen viewer">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+              </button>
+            </div>
+            <div id="pmThumbs" class="thumbs" role="group" aria-label="Project views"></div>
+          </div>
+          <div id="pmMeta" class="pm-meta">
+            <p id="pmCategory" class="eyebrow">CATEGORY</p>
+            <h2 id="pmTitle" class="pm-title">PROJECT</h2>
+            <p id="pmDesc" class="pm-desc"></p>
+            <dl class="spec-list">
+              <div class="spec"><dt>YEAR</dt><dd id="pmYear"></dd></div>
+              <div class="spec"><dt>LOCATION</dt><dd id="pmLocation"></dd></div>
+              <div class="spec"><dt>AREA</dt><dd id="pmArea"></dd></div>
+              <div class="spec"><dt>STATUS</dt><dd id="pmStatus"></dd></div>
+              <div class="spec"><dt>TEAM</dt><dd id="pmTeam"></dd></div>
+              <div class="spec"><dt>MATERIALS</dt><dd id="pmMaterials"></dd></div>
+            </dl>
+            <div class="pm-actions">
+              <button id="pmInquireBtn" class="btn btn-solid tap-target" type="button" aria-haspopup="dialog"><span class="btn-label">INQUIRE ABOUT THIS PROJECT</span></button>
+              <button id="pmNextBtn" class="btn btn-outline tap-target" type="button"><span class="btn-label">NEXT PROJECT</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightboxModal" class="modal-overlay lightbox" data-mode="photo" aria-hidden="true">
+    <div class="lb-dialog" role="dialog" aria-modal="true" aria-label="Project viewer" tabindex="-1">
+      <div class="lb-top">
+        <p id="lbCounter" class="lb-counter" aria-live="polite">01 / 04</p>
+        <div class="lb-mode" role="group" aria-label="Viewer mode">
+          <button id="lbModePhotoBtn" class="mode-btn tap-target is-active" type="button" aria-pressed="true">PHOTO</button>
+          <button id="lbModePlanBtn" class="mode-btn tap-target" type="button" aria-pressed="false">ARCHITECTURAL DRAWING</button>
+        </div>
+        <div class="lb-zoom" role="group" aria-label="Zoom">
+          <button id="lbZoomOutBtn" class="lb-btn tap-target" type="button" aria-label="Zoom out"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <button id="lbZoomResetBtn" class="lb-btn lb-zoom-level-btn tap-target" type="button" aria-label="Reset zoom"><span id="lbZoomLevel">100%</span></button>
+          <button id="lbZoomInBtn" class="lb-btn tap-target" type="button" aria-label="Zoom in"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+        </div>
+        <button id="lbCloseBtn" class="lb-btn lb-close tap-target modal-close-btn" type="button" data-close="lightboxModal" aria-label="Close viewer"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+      <div id="lbStage" class="lb-stage">
+        <img id="lbImg" class="img-fade lb-img" alt="" width="1600" height="1000" loading="lazy" decoding="async" referrerpolicy="no-referrer" draggable="false">
+        <div id="lbPlanHost" class="lb-plan-host" hidden></div>
+        <button id="lbPrevBtn" class="lb-nav lb-prev tap-target" type="button" aria-label="Previous view"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+        <button id="lbNextBtn" class="lb-nav lb-next tap-target" type="button" aria-label="Next view"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+      <div class="lb-bottom">
+        <div class="lb-info">
+          <p id="lbAngleMeta" class="lb-angle-meta eyebrow">EXTERIOR</p>
+          <p id="lbCaption" class="lb-caption"></p>
+        </div>
+        <div id="lbThumbs" class="thumbs lb-thumbs" role="group" aria-label="Views"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARCHIVE MODAL -->
+  <div id="archiveModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-panel modal-sheet-panel archive-panel" role="dialog" aria-modal="true" aria-labelledby="archiveTitle" tabindex="-1">
+      <div class="sheet-swipe-zone" data-swipe-close="archiveModal"><span class="sheet-drag-handle" aria-hidden="true"></span></div>
+      <button class="modal-close-btn tap-target" type="button" data-close="archiveModal" aria-label="Close archive"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <div class="modal-scroll">
+        <header class="modal-head">
+          <p class="eyebrow">ARCHIVE</p>
+          <h2 id="archiveTitle" class="modal-title">FULL ARCHIVE</h2>
+        </header>
+        <div class="catalog-toolbar">
+          <div id="archiveCategoryFilters" class="filter-row" role="group" aria-label="Filter archive by category">
+            <button class="filter-btn tap-target is-active" type="button" data-filter="ALL" aria-pressed="true">ALL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="RESIDENTIAL" aria-pressed="false">RESIDENTIAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="CULTURAL" aria-pressed="false">CULTURAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="COMMERCIAL" aria-pressed="false">COMMERCIAL</button>
+            <button class="filter-btn tap-target" type="button" data-filter="PAVILION" aria-pressed="false">PAVILION</button>
+          </div>
+          <div class="catalog-controls">
+            <label class="select-wrap">
+              <span class="select-label">YEAR</span>
+              <select id="archiveYearFilter" class="select tap-target" aria-label="Archive year"><option value="ALL">ALL YEARS</option></select>
+            </label>
+            <label class="select-wrap">
+              <span class="select-label">LOCATION</span>
+              <select id="archiveLocationFilter" class="select tap-target" aria-label="Archive location"><option value="ALL">ALL LOCATIONS</option></select>
+            </label>
+            <p id="archiveCount" class="catalog-count" role="status" aria-live="polite">10 PROJECTS</p>
+            <div class="view-toggle" role="group" aria-label="Archive layout">
+              <button id="archiveViewGridBtn" class="view-btn tap-target is-active" type="button" aria-pressed="true" aria-label="Grid view"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="view-btn-label">GRID</span></button>
+              <button id="archiveViewListBtn" class="view-btn tap-target" type="button" aria-pressed="false" aria-label="List view"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="view-btn-label">LIST</span></button>
+            </div>
+          </div>
+        </div>
+        <div id="archiveGrid" class="project-grid is-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JOURNAL READER -->
+  <div id="journalModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-panel modal-sheet-panel journal-panel" role="dialog" aria-modal="true" aria-labelledby="jmTitle" tabindex="-1">
+      <div class="sheet-swipe-zone" data-swipe-close="journalModal"><span class="sheet-drag-handle" aria-hidden="true"></span></div>
+      <button class="modal-close-btn tap-target" type="button" data-close="journalModal" aria-label="Close article"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <div class="modal-scroll">
+        <article class="jm-article">
+          <div class="jm-cover-wrap"><img id="jmCover" class="img-fade jm-cover" alt="" width="1600" height="900" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+          <div class="jm-head">
+            <p class="eyebrow"><span id="jmIssue">ISSUE 01</span><span class="jm-dot" aria-hidden="true"> / </span><span id="jmReadTime">5 MIN READ</span></p>
+            <h2 id="jmTitle" class="modal-title">ARTICLE</h2>
+          </div>
+          <div id="jmBody" class="jm-body"></div>
+          <div class="jm-foot"><button id="jmNextArticleBtn" class="btn btn-outline tap-target" type="button"><span class="btn-label">NEXT ARTICLE</span></button></div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDIO DRAWER -->
+  <div id="studioDrawerBackdrop" class="modal-overlay drawer-backdrop" aria-hidden="true">
+    <aside id="studioDrawer" class="drawer modal-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" tabindex="-1">
+      <div class="sheet-swipe-zone" data-swipe-close="studioDrawerBackdrop"><span class="sheet-drag-handle" aria-hidden="true"></span></div>
+      <button class="modal-close-btn tap-target" type="button" data-close="studioDrawerBackdrop" aria-label="Close drawer"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <div class="modal-scroll drawer-scroll">
+        <header class="modal-head">
+          <p class="eyebrow">FORMA ARCHITECTS</p>
+          <h2 id="drawerTitle" class="modal-title">THE STUDIO</h2>
+        </header>
+        <div class="drawer-tabs" role="tablist" aria-label="Studio information">
+          <button id="tabAboutBtn" class="drawer-tab tap-target" type="button" role="tab" aria-selected="true" aria-controls="tabAboutContent">ABOUT</button>
+          <button id="tabStudioBtn" class="drawer-tab tap-target" type="button" role="tab" aria-selected="false" aria-controls="tabStudioContent" tabindex="-1">TEAM &amp; OFFICES</button>
+        </div>
+        <div id="tabAboutContent" class="drawer-panel" role="tabpanel" aria-labelledby="tabAboutBtn">
+          <p class="drawer-lead">FORMA ARCHITECTS was founded in 2016 on a simple position: a building should be quiet enough to let light, material and the people inside it do the talking.</p>
+          <p>We design homes, cultural buildings, workplaces and pavilions in concrete, stone, timber and steel. Every project begins with a study of sun, wind and water on the site, and ends with a detail drawn at full scale.</p>
+          <p>Since 2016 the studio has completed 42+ works and received 14 awards, working from three offices.</p>
+        </div>
+        <div id="tabStudioContent" class="drawer-panel" role="tabpanel" aria-labelledby="tabStudioBtn" hidden>
+          <ul class="team-list">
+            <li><span class="team-name">Zain Al-Mansour</span><span class="team-role">Founding Principal</span></li>
+            <li><span class="team-name">Elena Vogel</span><span class="team-role">Design Director</span></li>
+            <li><span class="team-name">Omar Qureshi</span><span class="team-role">Head of Materiality</span></li>
+          </ul>
+          <p class="drawer-offices">LAHORE &middot; ISLAMABAD &middot; DUBAI</p>
+          <p><a class="inline-link" href="mailto:info@forma.studio">info@forma.studio</a></p>
+        </div>
+        <div class="drawer-foot"><button id="drawerStartBtn" class="btn btn-solid tap-target" type="button" aria-haspopup="dialog"><span class="btn-label">START A PROJECT</span></button></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- BRIEF MODAL -->
+  <div id="briefModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-panel modal-sheet-panel brief-panel" role="dialog" aria-modal="true" aria-labelledby="briefTitle" tabindex="-1">
+      <div class="sheet-swipe-zone" data-swipe-close="briefModal"><span class="sheet-drag-handle" aria-hidden="true"></span></div>
+      <button class="modal-close-btn tap-target" type="button" data-close="briefModal" aria-label="Close brief"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <div class="modal-scroll brief-scroll">
+        <header class="modal-head brief-head">
+          <p class="eyebrow">PROJECT BRIEF</p>
+          <h2 id="briefTitle" class="modal-title">START A PROJECT</h2>
+          <div class="brief-meta">
+            <p id="briefStepLabel" class="brief-step-label" aria-live="polite">STEP 1 OF 4</p>
+            <span id="briefDraftBadge" class="draft-badge" hidden>DRAFT SAVED</span>
+            <button id="briefClearDraftBtn" class="text-btn tap-target" type="button" hidden>CLEAR DRAFT</button>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Brief progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><span id="briefProgressBar" class="progress-bar"></span></div>
+        </header>
+
+        <div id="briefFormContainer">
+          <form id="briefForm" novalidate autocomplete="on">
+            <fieldset class="brief-step is-active" data-step="1">
+              <legend class="brief-legend">01 / WHAT ARE WE DESIGNING?</legend>
+              <div id="briefTypologyGroup" class="pill-group" role="group" aria-label="Project typology" aria-describedby="err-briefTypologyGroup">
+                <button class="pill tap-target" type="button" data-type="Residential" aria-pressed="false">RESIDENTIAL</button>
+                <button class="pill tap-target" type="button" data-type="Cultural" aria-pressed="false">CULTURAL</button>
+                <button class="pill tap-target" type="button" data-type="Commercial" aria-pressed="false">COMMERCIAL</button>
+                <button class="pill tap-target" type="button" data-type="Pavilion" aria-pressed="false">PAVILION</button>
+                <button class="pill tap-target" type="button" data-type="Interior" aria-pressed="false">INTERIOR</button>
+              </div>
+              <p id="err-briefTypologyGroup" class="field-error" role="alert" data-error-for="briefTypologyGroup"></p>
+              <div class="field">
+                <div class="field-row">
+                  <label class="field-label" for="briefAreaRange">APPROXIMATE AREA</label>
+                  <output id="briefAreaValue" class="area-value" for="briefAreaRange">1,000 SQM</output>
+                </div>
+                <input id="briefAreaRange" class="range" type="range" name="area" min="100" max="10000" step="50" value="1000" aria-describedby="briefEstimateOutput">
+                <div class="range-scale" aria-hidden="true"><span>100</span><span>10,000 SQM</span></div>
+                <output id="briefEstimateOutput" class="estimate" for="briefAreaRange" aria-live="polite">Select a typology for an estimate.</output>
+              </div>
+            </fieldset>
+
+            <fieldset class="brief-step" data-step="2">
+              <legend class="brief-legend">02 / WHERE AND WHEN?</legend>
+              <div class="field">
+                <label class="field-label" for="briefSiteLocation">SITE LOCATION</label>
+                <input id="briefSiteLocation" class="input" type="text" name="location" autocomplete="address-level2" placeholder="City, country or plot reference" aria-describedby="err-briefSiteLocation">
+                <p id="err-briefSiteLocation" class="field-error" role="alert" data-error-for="briefSiteLocation"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="briefSiteStatus">SITE STATUS</label>
+                <select id="briefSiteStatus" class="select select-block" name="siteStatus" aria-describedby="err-briefSiteStatus">
+                  <option value="">Select status</option>
+                  <option value="Site secured">Site secured</option>
+                  <option value="Under negotiation">Under negotiation</option>
+                  <option value="Still searching">Still searching</option>
+                  <option value="Existing building">Existing building</option>
+                </select>
+                <p id="err-briefSiteStatus" class="field-error" role="alert" data-error-for="briefSiteStatus"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="briefTimeline">TIMELINE</label>
+                <select id="briefTimeline" class="select select-block" name="timeline" aria-describedby="err-briefTimeline">
+                  <option value="">Select timeline</option>
+                  <option value="Within 3 months">Start within 3 months</option>
+                  <option value="3 to 6 months">Start in 3 to 6 months</option>
+                  <option value="6 to 12 months">Start in 6 to 12 months</option>
+                  <option value="Flexible">Flexible</option>
+                </select>
+                <p id="err-briefTimeline" class="field-error" role="alert" data-error-for="briefTimeline"></p>
+              </div>
+            </fieldset>
+
+            <fieldset class="brief-step" data-step="3">
+              <legend class="brief-legend">03 / WHO ARE YOU?</legend>
+              <div class="field">
+                <label class="field-label" for="briefName">FULL NAME</label>
+                <input id="briefName" class="input" type="text" name="name" autocomplete="name" aria-describedby="err-briefName">
+                <p id="err-briefName" class="field-error" role="alert" data-error-for="briefName"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="briefEmail">EMAIL</label>
+                <input id="briefEmail" class="input" type="email" name="email" autocomplete="email" inputmode="email" aria-describedby="err-briefEmail">
+                <p id="err-briefEmail" class="field-error" role="alert" data-error-for="briefEmail"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="briefPhone">PHONE <span class="optional">(OPTIONAL)</span></label>
+                <input id="briefPhone" class="input" type="tel" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="err-briefPhone">
+                <p id="err-briefPhone" class="field-error" role="alert" data-error-for="briefPhone"></p>
+              </div>
+            </fieldset>
+
+            <fieldset class="brief-step" data-step="4">
+              <legend class="brief-legend">04 / YOUR VISION</legend>
+              <div class="field">
+                <label class="field-label" for="briefVision">TELL US ABOUT THE PROJECT</label>
+                <textarea id="briefVision" class="input textarea" name="vision" rows="6" placeholder="Programme, mood, references, constraints." aria-describedby="err-briefVision"></textarea>
+                <p id="err-briefVision" class="field-error" role="alert" data-error-for="briefVision"></p>
+              </div>
+            </fieldset>
+
+            <div class="brief-nav">
+              <button id="briefPrevBtn" class="btn btn-ghost tap-target" type="button" hidden><span class="btn-label">BACK</span></button>
+              <button id="briefNextBtn" class="btn btn-solid tap-target" type="button"><span class="btn-label">CONTINUE</span></button>
+              <button id="briefSubmitBtn" class="btn btn-solid tap-target" type="submit" hidden><span class="btn-label">SEND BRIEF</span></button>
+            </div>
+          </form>
+        </div>
+
+        <div id="briefSuccessState" class="brief-success" role="status" tabindex="-1" hidden>
+          <p class="eyebrow">BRIEF RECEIVED</p>
+          <h3 class="modal-title">THANK YOU.</h3>
+          <p class="brief-success-lede">We will reply within two working days. A copy of your brief:</p>
+          <div id="briefSummaryOutput" class="brief-summary"></div>
+          <button id="briefResetBtn" class="btn btn-outline tap-target" type="button"><span class="btn-label">START ANOTHER BRIEF</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <noscript><p class="noscript-note">FORMA ARCHITECTS works best with JavaScript enabled.</p></noscript>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/floorplans.js"></script>
+  <script defer src="./js/motion.js"></script>
+  <script defer src="./js/lightbox.js"></script>
+  <script defer src="./js/brief.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

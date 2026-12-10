@@ -1,0 +1,109 @@
+/* FORMA ARCHITECTS: motion, reveals, Ken Burns, magnetic & reduced-motion overrides */
+
+/* Reveal animation (transform & opacity only) */
+.js .reveal {
+  transition:
+    opacity var(--dur-3) var(--ease) var(--reveal-delay, 0ms),
+    transform var(--dur-3) var(--ease) var(--reveal-delay, 0ms);
+}
+.js .reveal.is-animating {
+  will-change: opacity, transform;
+}
+
+/* Ken Burns subtle slow drift on active hero slide */
+@keyframes hero-ken-burns {
+  0%   { transform: scale(1.0) translate3d(0, 0, 0); }
+  100% { transform: scale(1.075) translate3d(0, -1%, 0); }
+}
+.hero-slide .hero-slide-img {
+  transform: scale(1.0);
+}
+.hero-slide.is-active .hero-slide-img {
+  animation: hero-ken-burns 12s linear forwards;
+  will-change: transform;
+}
+
+/* Hero copy crossfade helper */
+.hero-content.is-transitioning {
+  opacity: 0;
+  transform: translate3d(0, 0.75rem, 0);
+  will-change: opacity, transform;
+}
+.hero-content {
+  transition: opacity 0.45s var(--ease), transform 0.55s var(--ease);
+}
+
+/* Scroll cue subtle pulse */
+@keyframes scroll-cue {
+  0%, 100% { transform: scaleY(1); opacity: 0.9; }
+  50%      { transform: scaleY(0.45); opacity: 0.35; }
+}
+.hero-scroll-line {
+  transform-origin: top center;
+  animation: scroll-cue 2.6s var(--ease) infinite;
+}
+
+/* FLIP helper classes (JS manages inline transform/opacity) */
+.flip-animating {
+  will-change: transform, opacity;
+}
+
+/* Parallax / drag / pan active hints */
+.hero-parallax.is-animating { will-change: transform; }
+.modal-sheet-panel.dragging { will-change: transform; }
+.lb-stage.is-panning .lb-img,
+.lb-stage.is-panning .lb-plan-host { will-change: transform; }
+
+/* Magnetic CTA: fine pointer + hover only */
+@media (hover: hover) and (pointer: fine) {
+  .magnetic {
+    transition:
+      transform 0.35s var(--ease),
+      color var(--dur-1) var(--ease),
+      border-color var(--dur-1) var(--ease),
+      background-color var(--dur-1) var(--ease);
+  }
+  .magnetic.is-magnetic-active {
+    transition:
+      transform 0.08s linear,
+      color var(--dur-1) var(--ease),
+      border-color var(--dur-1) var(--ease),
+      background-color var(--dur-1) var(--ease);
+    will-change: transform;
+  }
+}
+
+/* Reduced motion: disable inertial scroll hints, parallax, Ken Burns, magnetic & reveal motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .hero-slide.is-active .hero-slide-img {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto !important;
+  }
+  .hero-parallax {
+    transform: none !important;
+  }
+  .magnetic {
+    transform: none !important;
+  }
+  .fullscreen-menu {
+    clip-path: none !important;
+  }
+  .custom-cursor {
+    display: none !important;
+  }
+  .img-fade {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,62 @@
+/* FORMA ARCHITECTS: design tokens */
+:root {
+  color-scheme: dark;
+
+  /* palette */
+  --c-obsidian: #0f1012;
+  --c-surface: #151619;
+  --c-surface-2: #1b1c20;
+  --c-footer: #0b0c0e;
+  --c-offwhite: #eae8e3;
+  --c-muted: #8f9094;
+  --c-accent: #c9a87c;
+  --c-danger: #e0907c;
+  --line: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.35);
+  --scrim: rgba(8, 9, 10, 0.72);
+
+  /* type */
+  --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --fs-label: 0.6875rem;                       /* 11px */
+  --fs-small: 0.875rem;
+  --fs-body: 1rem;
+  --fs-lede: clamp(1rem, 0.94rem + 0.3vw, 1.25rem);
+  --fs-h2: clamp(2.5rem, 1.5rem + 5vw, 6rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
+  --fs-hero: clamp(3.5rem, 1rem + 14vw, 12rem);
+  --track-label: 0.22em;
+  --track-display: 0.06em;
+
+  /* layout */
+  --max: 90rem;
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 3rem);
+  --section-y: clamp(4.5rem, 3rem + 7vw, 9rem);
+  --nav-h: 4.25rem;
+  --tap: 3rem;                                 /* 48px */
+
+  /* safe areas */
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+
+  /* motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 0.25s;
+  --dur-2: 0.5s;
+  --dur-3: 0.9s;
+
+  /* z */
+  --z-nav: 50;
+  --z-menu: 60;
+  --z-modal: 80;
+  --z-lightbox: 90;
+  --z-toast: 100;
+  --z-cursor: 110;
+
+  /* viewport units, with fallbacks */
+  --vh-full: 100vh;
+}
+@supports (height: 100svh) { :root { --vh-full: 100svh; } }
